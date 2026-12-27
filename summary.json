@@ -1,0 +1,49 @@
+{
+  "clock": {
+    "future": 3,
+    "ready": 4,
+    "waiting": 2
+  },
+  "global_null": {
+    "1": {
+      "bh": 0.049333,
+      "raw": 0.049333,
+      "theory": 0.05
+    },
+    "4": {
+      "bh": 0.0495,
+      "raw": 0.178833,
+      "theory": 0.185494
+    },
+    "12": {
+      "bh": 0.050667,
+      "raw": 0.452333,
+      "theory": 0.45964
+    },
+    "24": {
+      "bh": 0.0495,
+      "raw": 0.701667,
+      "theory": 0.708011
+    },
+    "48": {
+      "bh": 0.045833,
+      "raw": 0.9085,
+      "theory": 0.914742
+    }
+  },
+  "rank_ic": {
+    "group_only": {
+      "periods": 72,
+      "pooled": 0.622163,
+      "valid_slices": 288,
+      "within": 0.002246
+    },
+    "within_link": {
+      "periods": 72,
+      "pooled": 0.766628,
+      "valid_slices": 288,
+      "within": 0.410719
+    }
+  },
+  "simulation_only": true
+}
